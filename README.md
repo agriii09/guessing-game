@@ -1,0 +1,1 @@
+this includes a guessing game, which uses random module and generates a random result the user has to guess the number when guessed number is equal to generated number then the software prints number found
